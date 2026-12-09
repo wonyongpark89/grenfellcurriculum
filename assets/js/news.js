@@ -7,6 +7,14 @@
 
 window.GRENFELL_NEWS_ITEMS = [
   {
+    title: 'New funding: Remembering Forward',
+    date: '2026-12-09',
+    displayDate: 'December 2026',
+    summary: 'The University of Southampton’s AHRC Impact Acceleration Account has awarded funding for Remembering Forward, a new project with London Museum and The Grenfell Foundation. Working with young people, the team will explore how Grenfell is remembered and taught and develop resources for schools and teachers.',
+    href: 'https://www.wonyongpark.com/project12/',
+    linkText: 'Read about the project'
+  },
+  {
     title: 'Collaboration recognised in parliamentary motion',
     date: '2026-11-17',
     displayDate: 'November 2026',
